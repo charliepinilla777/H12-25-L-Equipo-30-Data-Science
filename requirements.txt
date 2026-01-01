@@ -1,0 +1,12 @@
+﻿# Proyecto: Predicción de retrasos de vuelos (Oracle Hackathon)
+# Modelo: Random Forest + exportación ONNX
+
+pandas
+numpy
+scikit-learn
+kagglehub[pandas-datasets]
+onnx
+skl2onnx
+onnxruntime
+joblib
+matplotlib

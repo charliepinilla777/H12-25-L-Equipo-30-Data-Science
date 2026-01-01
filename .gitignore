@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (muy importante)
+data/
+*.csv
+*.parquet
+
+# Kaggle credentials (si existen)
+kaggle.json
+
+# OS
+.DS_Store
+
+# Modelos grandes (exceden límite de GitHub)
+*.joblib
+models/*.joblib
+models/**/*.joblib
