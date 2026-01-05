@@ -1,0 +1,103 @@
+{
+    "fecha_entrenamiento": "2025-12-30 10:30:49",
+    "tamano_entrenamiento": 160000,
+    "tamano_prueba": 40000,
+    "exactitud": 0.767275,
+    "precision": 0.7632102440913319,
+    "recall": 0.767275,
+    "f1": 0.7651993105993206,
+    "roc_auc": 0.6619045519055663,
+    "reporte": {
+        "Sin Retraso": {
+            "precision": 0.855706611446235,
+            "recall": 0.863663900163567,
+            "f1-score": 0.8596668425416447,
+            "support": 33014.0
+        },
+        "Con Retraso": {
+            "precision": 0.32609672106602783,
+            "recall": 0.31176638992270256,
+            "f1-score": 0.3187705817782656,
+            "support": 6986.0
+        },
+        "accuracy": 0.767275,
+        "macro avg": {
+            "precision": 0.5909016662561315,
+            "recall": 0.5877151450431348,
+            "f1-score": 0.5892187121599551,
+            "support": 40000.0
+        },
+        "weighted avg": {
+            "precision": 0.7632102440913319,
+            "recall": 0.767275,
+            "f1-score": 0.7651993105993206,
+            "support": 40000.0
+        }
+    },
+    "matriz_confusion": [
+        [
+            28513,
+            4501
+        ],
+        [
+            4808,
+            2178
+        ]
+    ],
+    "caracteristicas": {
+        "todas": [
+            "MONTH",
+            "DAY_OF_WEEK",
+            "DAY_OF_MONTH",
+            "DEP_HOUR_SIN",
+            "DEP_HOUR_COS",
+            "MONTH_SIN",
+            "MONTH_COS",
+            "DAY_OF_WEEK_SIN",
+            "DAY_OF_WEEK_COS",
+            "DEP_HOUR",
+            "ARR_HOUR",
+            "IS_WEEKEND",
+            "IS_FRIDAY",
+            "DISTANCE",
+            "HOUR_DISTANCE_INTERACTION",
+            "WEEKEND_DISTANCE_INTERACTION",
+            "CARRIER_CATEGORY",
+            "TIME_OF_DAY",
+            "SEASON",
+            "DISTANCE_CATEGORY",
+            "ROUTE_POPULARITY_CATEGORY"
+        ],
+        "numericas": [
+            "MONTH",
+            "DAY_OF_WEEK",
+            "DAY_OF_MONTH",
+            "DEP_HOUR_SIN",
+            "DEP_HOUR_COS",
+            "MONTH_SIN",
+            "MONTH_COS",
+            "DAY_OF_WEEK_SIN",
+            "DAY_OF_WEEK_COS",
+            "DEP_HOUR",
+            "ARR_HOUR",
+            "IS_WEEKEND",
+            "IS_FRIDAY",
+            "DISTANCE",
+            "HOUR_DISTANCE_INTERACTION",
+            "WEEKEND_DISTANCE_INTERACTION"
+        ],
+        "categoricas": [
+            "CARRIER_CATEGORY",
+            "TIME_OF_DAY",
+            "SEASON",
+            "DISTANCE_CATEGORY",
+            "ROUTE_POPULARITY_CATEGORY"
+        ]
+    },
+    "rutas_visualizaciones": {
+        "matriz_confusion": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas_optimizadas\\matriz_confusion_optimizada.png",
+        "curva_roc": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas_optimizadas\\curva_roc_optimizada.png",
+        "importancia_caracteristicas": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas_optimizadas\\importancia_caracteristicas_optimizada.png",
+        "distribucion_predicciones": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas_optimizadas\\distribucion_predicciones_optimizada.png"
+    }
+}

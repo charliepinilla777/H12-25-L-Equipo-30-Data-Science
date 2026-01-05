@@ -1,0 +1,74 @@
+{
+    "fecha_entrenamiento": "2025-12-30 10:07:58",
+    "tamano_entrenamiento": 80000,
+    "tamano_prueba": 20000,
+    "exactitud": 0.55755,
+    "precision": 0.7709144029690684,
+    "recall": 0.55755,
+    "f1": 0.6098830276127776,
+    "roc_auc": 0.6371314109562973,
+    "reporte": {
+        "Sin Retraso": {
+            "precision": 0.8846153846153846,
+            "recall": 0.5335877400205948,
+            "f1-score": 0.6656591226810745,
+            "support": 16509.0
+        },
+        "Con Retraso": {
+            "precision": 0.23322047400916152,
+            "recall": 0.6708679461472358,
+            "f1-score": 0.3461168994310205,
+            "support": 3491.0
+        },
+        "accuracy": 0.55755,
+        "macro avg": {
+            "precision": 0.558917929312273,
+            "recall": 0.6022278430839153,
+            "f1-score": 0.5058880110560475,
+            "support": 20000.0
+        },
+        "weighted avg": {
+            "precision": 0.7709144029690684,
+            "recall": 0.55755,
+            "f1-score": 0.6098830276127776,
+            "support": 20000.0
+        }
+    },
+    "matriz_confusion": [
+        [
+            8809,
+            7700
+        ],
+        [
+            1149,
+            2342
+        ]
+    ],
+    "caracteristicas": {
+        "todas": [
+            "MONTH",
+            "DAY_OF_WEEK",
+            "OP_UNIQUE_CARRIER",
+            "CRS_DEP_TIME",
+            "DISTANCE",
+            "DEP_HOUR",
+            "DEP_HOUR_SIN",
+            "DEP_HOUR_COS",
+            "IS_WEEKEND"
+        ],
+        "numericas": [
+            "DEP_HOUR",
+            "DEP_HOUR_SIN",
+            "DEP_HOUR_COS",
+            "IS_WEEKEND"
+        ],
+        "categoricas": [
+            "OP_UNIQUE_CARRIER"
+        ]
+    },
+    "rutas_visualizaciones": {
+        "matriz_confusion": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas\\matriz_confusion.png",
+        "curva_roc": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas\\curva_roc.png",
+        "distribucion_predicciones": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\models\\metricas\\distribucion_predicciones.png"
+    }
+}

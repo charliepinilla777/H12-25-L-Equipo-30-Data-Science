@@ -1,0 +1,47 @@
+======================================================================
+REPORTE DE ENTRENAMIENTO - MODELO OPTIMIZADO DE PREDICCIÓN DE RETRASOS DE VUELOS
+======================================================================
+
+INFORMACIÓN GENERAL
+--------------------------------------------------
+Fecha de generación: 2025-12-30 10:30:49
+Tamaño del conjunto de entrenamiento: 160,000 registros
+Tamaño del conjunto de prueba: 40,000 registros
+Número de características: 21
+
+MÉTRICAS DE RENDIMIENTO
+--------------------------------------------------
+Exactitud (Accuracy): 0.7673
+Precisión (Precision): 0.7632
+Sensibilidad (Recall): 0.7673
+Puntuación F1: 0.7652
+ROC AUC: 0.6619
+
+REPORTE DE CLASIFICACIÓN
+--------------------------------------------------
+
+Sin Retraso:
+  precision: 0.8557
+  recall: 0.8637
+  f1-score: 0.8597
+  support: 33014.0000
+
+Con Retraso:
+  precision: 0.3261
+  recall: 0.3118
+  f1-score: 0.3188
+  support: 6986.0000
+
+Accuracy:
+
+Macro Avg:
+  precision: 0.5909
+  recall: 0.5877
+  f1-score: 0.5892
+  support: 40000.0000
+
+Weighted Avg:
+  precision: 0.7632
+  recall: 0.7673
+  f1-score: 0.7652
+  support: 40000.0000

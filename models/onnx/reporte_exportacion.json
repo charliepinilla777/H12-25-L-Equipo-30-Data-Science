@@ -1,0 +1,28 @@
+{
+  "fecha_exportacion": "2026-01-05T07:20:26.052922",
+  "modelo_onnx": {
+    "ruta": null,
+    "estado": "fallido",
+    "formato": "ONNX"
+  },
+  "dtos_java": {
+    "directorio": "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\java_dtos",
+    "archivos_generados": [
+      "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\java_dtos\\FlightRequest.java",
+      "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\java_dtos\\PredictionResponse.java",
+      "C:\\Users\\Carlos\\Desktop\\prediccion-de-vuelos\\H12-25-L-Equipo-30-Data-Science\\java_dtos\\README.md"
+    ],
+    "lenguaje": "Java",
+    "version": "Java 14+ (records)"
+  },
+  "caracteristicas_modelo": {
+    "tipo": "Pipeline sklearn",
+    "clasificador": "VotingClassifier (RandomForest + GradientBoosting)",
+    "preprocesamiento": "ColumnTransformer con escalado y codificación"
+  },
+  "integracion": {
+    "api_rest": "Flask (Python)",
+    "formato_entrada": "JSON",
+    "formato_salida": "JSON"
+  }
+}

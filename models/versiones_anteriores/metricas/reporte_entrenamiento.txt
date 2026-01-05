@@ -1,0 +1,36 @@
+======================================================================
+REPORTE DE ENTRENAMIENTO - MODELO DE PREDICCIÓN DE RETRASOS DE VUELOS
+======================================================================
+
+INFORMACIÓN GENERAL
+--------------------------------------------------
+Fecha de generación: 2025-12-30 10:07:58
+Tamaño del conjunto de entrenamiento: 80,000 registros
+Tamaño del conjunto de prueba: 20,000 registros
+Número de características: 9
+
+MÉTRICAS DE RENDIMIENTO
+--------------------------------------------------
+Exactitud (Accuracy): 0.5575
+Precisión (Precision): 0.7709
+Sensibilidad (Recall): 0.5575
+Puntuación F1: 0.6099
+ROC AUC: 0.6371
+
+REPORTE DE CLASIFICACIÓN
+--------------------------------------------------
+
+Accuracy:
+  Valor: 0.5575
+
+Macro Avg:
+  precision: 0.5589
+  recall: 0.6022
+  f1-score: 0.5059
+  support: 20000.0000
+
+Weighted Avg:
+  precision: 0.7709
+  recall: 0.5575
+  f1-score: 0.6099
+  support: 20000.0000
